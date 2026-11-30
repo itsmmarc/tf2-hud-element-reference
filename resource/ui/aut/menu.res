@@ -2000,6 +2000,160 @@
 					}
 				}
 
+				// Saves for resource/optionssubhaptics.res, because that page cannot run aliases
+				"OptTest"
+				{
+					"ControlName"					"EditablePanel"
+					"fieldName"						"OptTest"
+					"xpos"							"0"
+					"ypos"							"346"
+					"zpos"							"1"
+					"wide"							"600"
+					"tall"							"24"
+					"visible"						"1"
+					"enabled"						"1"
+					"proportionaltoparent"			"1"
+					"PaintBackgroundType"			"2"
+					"bgcolor_override"				"TransparentBlack"
+
+					"Box"
+					{
+						"ControlName"					"Panel"
+						"fieldName"						"Box"
+						"xpos"							"8"
+						"ypos"							"4"
+						"zpos"							"2"
+						"wide"							"16"
+						"tall"							"16"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"paintbackground"				"1"
+						"bgcolor_override"				"TanDark"
+						"mouseinputenabled"				"0"
+					}
+
+					"Label"
+					{
+						"ControlName"					"CExLabel"
+						"fieldName"						"Label"
+						"xpos"							"30"
+						"ypos"							"4"
+						"zpos"							"2"
+						"wide"							"560"
+						"tall"							"16"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"font"							"HudFontSmallest"
+						"labelText"						"Options tab #base log test (restart the game, then open the Advanced UI tab)"
+						"textAlignment"					"west"
+						"fgcolor"						"HudOffWhite"
+						"mouseinputenabled"				"0"
+					}
+
+					// shown while checked; clicking unchecks it
+					"On"
+					{
+						"ControlName"					"EditablePanel"
+						"fieldName"						"On"
+						"xpos"							"0"
+						"ypos"							"0"
+						"zpos"							"5"
+						"wide"							"f0"
+						"tall"							"f0"
+						"visible"						"0"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+
+						"Tick"
+						{
+							"ControlName"					"ImagePanel"
+							"fieldName"						"Tick"
+							"xpos"							"8"
+							"ypos"							"4"
+							"zpos"							"2"
+							"wide"							"16"
+							"tall"							"16"
+							"visible"						"1"
+							"enabled"						"1"
+							"proportionaltoparent"			"1"
+							"image"							"checkmark"
+							"scaleImage"					"1"
+							"mouseinputenabled"				"0"
+						}
+
+						"Click"
+						{
+							"ControlName"					"CExButton"
+							"fieldName"						"Click"
+							"xpos"							"0"
+							"ypos"							"0"
+							"zpos"							"10"
+							"wide"							"f0"
+							"tall"							"f0"
+							"visible"						"1"
+							"enabled"						"1"
+							"proportionaltoparent"			"1"
+							"labelText"						""
+							"font"							"HudFontSmallest"
+							"border_default"				"NoBorder"
+							"border_armed"					"NoBorder"
+							"command"						"engine aut_opt_off; hud_reloadscheme"
+							"sound_depressed"				"UI/buttonclick.wav"
+							"sound_released"				"UI/buttonclickrelease.wav"
+							"paintbackground"				"1"
+							"defaultBgColor_override"		"Blank"
+							"armedBgColor_override"			"255 255 255 12"
+							"depressedBgColor_override"		"255 255 255 24"
+							"selectedBgColor_override"		"255 255 255 24"
+							"actionsignallevel"				"5"
+						}
+					}
+
+					// shown while unchecked; clicking checks it
+					"Off"
+					{
+						"ControlName"					"EditablePanel"
+						"fieldName"						"Off"
+						"xpos"							"0"
+						"ypos"							"0"
+						"zpos"							"6"
+						"wide"							"f0"
+						"tall"							"f0"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+
+						"Click"
+						{
+							"ControlName"					"CExButton"
+							"fieldName"						"Click"
+							"xpos"							"0"
+							"ypos"							"0"
+							"zpos"							"10"
+							"wide"							"f0"
+							"tall"							"f0"
+							"visible"						"1"
+							"enabled"						"1"
+							"proportionaltoparent"			"1"
+							"labelText"						""
+							"font"							"HudFontSmallest"
+							"border_default"				"NoBorder"
+							"border_armed"					"NoBorder"
+							"command"						"engine aut_opt_on; hud_reloadscheme"
+							"sound_depressed"				"UI/buttonclick.wav"
+							"sound_released"				"UI/buttonclickrelease.wav"
+							"paintbackground"				"1"
+							"defaultBgColor_override"		"Blank"
+							"armedBgColor_override"			"255 255 255 12"
+							"depressedBgColor_override"		"255 255 255 24"
+							"selectedBgColor_override"		"255 255 255 24"
+							"actionsignallevel"				"5"
+						}
+					}
+				}
+
 				// closes the open list when you click anywhere else on the page
 				"Dd_Catch"
 				{
