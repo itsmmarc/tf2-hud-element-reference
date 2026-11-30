@@ -82,6 +82,7 @@ A HUD's `resource/chat_english.txt` can override text from the game's other Engl
 - The stock in-game vote, mute, report and coach buttons are gone from the pause menu.
 - The volume sliders and the cvar checkboxes change your real settings.
 - Give every `CExButton` or `CExImageButton` with text an `fgcolor` that matches its `defaultFgColor_override`. Otherwise, `hud_reloadscheme` changes the text color until you hover over the button.
+- Use `CExImageButton` for image buttons. `CImageButton` isn't shown. In the SDK, setting its `inactiveimage` without `activeimage` can crash the game, `inactivedrawcolor` colors the active image, and another panel using the same image can change its size.
 - If a saved file will be run with `exec`, each command must be a single word, such as an alias name. `echo alias; echo name` writes two lines, and each one runs as its own command. Files loaded with `#base` can be split across lines.
 - A control can be in the SDK but missing from the game, like `AnalogBar`. Search `tf/bin/x64/client.dll` for its name before using it. Finding the name doesn't prove that a `.res` file can create it.
 - There are two collapsible sections. `CMatchHistoryEntryPanel` on Containers is animated, but always starts closed. The `ExpandButton` section on Inputs opens instantly and is saved.

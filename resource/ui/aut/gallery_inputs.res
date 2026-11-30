@@ -208,85 +208,11 @@
 					}
 				}
 
-				"C_ImageBtn"
-				{
-					"ControlName"					"EditablePanel"
-					"fieldName"						"C_ImageBtn"
-					"xpos"							"0"
-					"ypos"							"62"
-					"zpos"							"1"
-					"wide"							"194"
-					"tall"							"56"
-					"visible"						"1"
-					"enabled"						"1"
-					"proportionaltoparent"			"1"
-					"PaintBackgroundType"			"2"
-					"bgcolor_override"				"TransparentBlack"
-
-					"Title"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Title"
-						"xpos"							"6"
-						"ypos"							"3"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallestBold"
-						"labelText"						"CImageButton"
-						"textAlignment"					"west"
-						"fgcolor"						"TanLight"
-						"mouseinputenabled"				"0"
-					}
-
-					"Demo"
-					{
-						"ControlName"					"CImageButton"
-						"fieldName"						"Demo"
-						"xpos"							"8"
-						"ypos"							"22"
-						"zpos"							"2"
-						"wide"							"26"
-						"tall"							"26"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"labelText"						""
-						"scaleImage"					"1"
-						"activeimage"					"pve/buy_enabled"
-						"inactiveimage"					"pve/buy_disabled"
-						"command"						"engine echo aut_image_button"
-						"actionsignallevel"				"4"
-					}
-
-					"Use"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Use"
-						"xpos"							"42"
-						"ypos"							"28"
-						"zpos"							"2"
-						"wide"							"146"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallest"
-						"labelText"						"Swaps image on hover"
-						"textAlignment"					"west"
-						"fgcolor"						"HudOffWhite"
-						"mouseinputenabled"				"0"
-					}
-				}
-
 				"C_ExCheck"
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_ExCheck"
-					"xpos"							"203"
+					"xpos"							"0"
 					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
@@ -339,7 +265,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_CvarCheck"
-					"xpos"							"406"
+					"xpos"							"203"
 					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
@@ -421,8 +347,8 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Radio"
-					"xpos"							"0"
-					"ypos"							"124"
+					"xpos"							"406"
+					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
 					"tall"							"56"
@@ -530,7 +456,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Toggle"
-					"xpos"							"203"
+					"xpos"							"0"
 					"ypos"							"124"
 					"zpos"							"1"
 					"wide"							"194"
@@ -582,7 +508,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_CvarSlider"
-					"xpos"							"406"
+					"xpos"							"203"
 					"ypos"							"124"
 					"zpos"							"1"
 					"wide"							"194"
