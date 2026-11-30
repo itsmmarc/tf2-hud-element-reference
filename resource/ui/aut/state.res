@@ -1,0 +1,7 @@
+// Saved state, written by the aliases in cfg/aut_setup.cfg. Missing files are skipped.
+// One file per independent setting. Add new settings here.
+#base "../../../../../cfg/aut/aut_page.txt"
+#base "../../../../../cfg/aut/aut_popup.txt"
+#base "../../../../../cfg/aut/aut_check.txt"
+#base "../../../../../cfg/aut/aut_size.txt"
+#base "../../../../../cfg/aut/aut_color.txt"
