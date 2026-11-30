@@ -1,4 +1,4 @@
-# advanced-ui-tech
+# TF2 Hud Element Reference
 
 TF2's default HUD, with the main menu replaced by examples of VGUI controls. The Custom page adds a checkbox, radio group, dropdown, info popover and confirm dialog built with `#base` and `con_logfile`. It also has native `CExCheckButton`, `ToggleButton` and `RadioButton` controls that show saved settings. All the settings on the page are saved.
 
@@ -10,20 +10,20 @@ If the tabs or Custom page don't respond, another mod's `valve.rc` is probably b
 
 ## Files
 
-| File | Purpose |
-| --- | --- |
-| `resource/ui/mainmenuoverride.res` | Loads everything when the menu is created. `#base` lines only. |
-| `scripts/hudlayout.res` | Loads the saved state and `menu.res` again on every `hud_reloadscheme`. `#base` lines only. |
-| `resource/ui/aut/state.res` | Lists the saved state files. |
-| `resource/ui/aut/menu.res` | Tabs, Custom page, the saved section on Inputs, popups and footer. |
-| `resource/ui/aut/gallery_*.res` | Everything else on the other four pages. Only loaded when the menu is created. |
-| `resource/ui/mainmenuoverride_base.res` | Stock backgrounds and tooltip, plus hidden panels the game expects. |
-| `scripts/hudlayout_base.res` | Unchanged stock hudlayout. |
-| `resource/optionssubhaptics.res` | Loads the extra Options tab's saved file, then its contents. `#base` lines only. |
-| `resource/optionssubhaptics_base.res` | Extra Options tab: plain vgui controls that don't need C++ code, plus three tests. |
-| `resource/chat_english.txt` | Renames the extra Options tab. Also keeps the stock chat strings. |
-| `materials/vgui/aut/aut_fade.vmt` | Animated VMT for the Options tab. It fades a stock texture with a `Sine` proxy. |
-| `cfg/aut_setup.cfg` | Aliases that save each setting, plus startup. |
+| File                                    | Purpose                                                                                     |
+| --------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `resource/ui/mainmenuoverride.res`      | Loads everything when the menu is created. `#base` lines only.                              |
+| `scripts/hudlayout.res`                 | Loads the saved state and `menu.res` again on every `hud_reloadscheme`. `#base` lines only. |
+| `resource/ui/aut/state.res`             | Lists the saved state files.                                                                |
+| `resource/ui/aut/menu.res`              | Tabs, Custom page, the saved section on Inputs, popups and footer.                          |
+| `resource/ui/aut/gallery_*.res`         | Everything else on the other four pages. Only loaded when the menu is created.              |
+| `resource/ui/mainmenuoverride_base.res` | Stock backgrounds and tooltip, plus hidden panels the game expects.                         |
+| `scripts/hudlayout_base.res`            | Unchanged stock hudlayout.                                                                  |
+| `resource/optionssubhaptics.res`        | Loads the extra Options tab's saved file, then its contents. `#base` lines only.            |
+| `resource/optionssubhaptics_base.res`   | Extra Options tab: plain vgui controls that don't need C++ code, plus three tests.          |
+| `resource/chat_english.txt`             | Renames the extra Options tab. Also keeps the stock chat strings.                           |
+| `materials/vgui/aut/aut_fade.vmt`       | Animated VMT for the Options tab. It fades a stock texture with a `Sine` proxy.             |
+| `cfg/aut_setup.cfg`                     | Aliases that save each setting, plus startup.                                               |
 
 ## Add a setting
 
@@ -49,19 +49,19 @@ TF2 has an unused Options page for haptic devices, and its tab only appears whil
 
 Plain vgui controls that aren't shown:
 
-| Control | Why |
-| --- | --- |
-| `CBitmapImagePanel` | It works, but `ImagePanel` is usually the better choice. Its one extra feature is `preserveAspectRatio`, which fits an image inside its panel without stretching it, plus `imageAlignment` to align it. With `ImagePanel`, use `scaleImage 1` and match the panel to the image's shape, such as `wide "o1"` for a square image. `ImagePanel` also supports tiling, rotation and a fill color. The `ControlName` needs the `C`. |
-| `ListPanel`, `ListViewPanel`, `PanelListPanel`, `SectionedListPanel`, `TreeView`, `CTreeViewListControl`, `GraphPanel`, `MenuBar`, `MenuButton`, `ComboBox` | Need code to add their contents. |
-| `AnimatingImagePanel` | Needs code to animate. |
-| `ProgressBar`, `ContinuousProgressBar`, `CircularProgressBar` | A file can only set a fixed `progress` (0 to 1). They need code to move. |
-| `Slider`, `ScrollBar_Horizontal`, `ScrollBar_Vertical`, `TextEntry` | Need code to use their position or text. |
-| `CheckButton`, `ToggleButton`, `RadioButton`, `ExpandButton` | Need code to use their on/off state. On the main menu, the last three show saved settings, with invisible buttons on top to change them. |
-| `MenuItem` | Treats its parent as a `Menu`, so it can crash the game anywhere else. |
-| `Menu`, `MessageBox` | These are pop-up windows, not controls for a page. |
-| `CControllerMap` | Maps controller buttons and has nothing to show. |
-| `AnalogBar`, `ContinuousAnalogBar`, `RotatingProgressBar` | Not in `GameUI.dll`. `RotatingProgressBar` works on the main menu. |
-| `PropertySheet`, `Frame`, `ScrollableEditablePanel` and others without a factory | A `.res` file can't create them. |
+| Control                                                                                                                                                     | Why                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `CBitmapImagePanel`                                                                                                                                         | It works, but `ImagePanel` is usually the better choice. Its one extra feature is `preserveAspectRatio`, which fits an image inside its panel without stretching it, plus `imageAlignment` to align it. With `ImagePanel`, use `scaleImage 1` and match the panel to the image's shape, such as `wide "o1"` for a square image. `ImagePanel` also supports tiling, rotation and a fill color. The `ControlName` needs the `C`. |
+| `ListPanel`, `ListViewPanel`, `PanelListPanel`, `SectionedListPanel`, `TreeView`, `CTreeViewListControl`, `GraphPanel`, `MenuBar`, `MenuButton`, `ComboBox` | Need code to add their contents.                                                                                                                                                                                                                                                                                                                                                                                               |
+| `AnimatingImagePanel`                                                                                                                                       | Needs code to animate.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `ProgressBar`, `ContinuousProgressBar`, `CircularProgressBar`                                                                                               | A file can only set a fixed `progress` (0 to 1). They need code to move.                                                                                                                                                                                                                                                                                                                                                       |
+| `Slider`, `ScrollBar_Horizontal`, `ScrollBar_Vertical`, `TextEntry`                                                                                         | Need code to use their position or text.                                                                                                                                                                                                                                                                                                                                                                                       |
+| `CheckButton`, `ToggleButton`, `RadioButton`, `ExpandButton`                                                                                                | Need code to use their on/off state. On the main menu, the last three show saved settings, with invisible buttons on top to change them.                                                                                                                                                                                                                                                                                       |
+| `MenuItem`                                                                                                                                                  | Treats its parent as a `Menu`, so it can crash the game anywhere else.                                                                                                                                                                                                                                                                                                                                                         |
+| `Menu`, `MessageBox`                                                                                                                                        | These are pop-up windows, not controls for a page.                                                                                                                                                                                                                                                                                                                                                                             |
+| `CControllerMap`                                                                                                                                            | Maps controller buttons and has nothing to show.                                                                                                                                                                                                                                                                                                                                                                               |
+| `AnalogBar`, `ContinuousAnalogBar`, `RotatingProgressBar`                                                                                                   | Not in `GameUI.dll`. `RotatingProgressBar` works on the main menu.                                                                                                                                                                                                                                                                                                                                                             |
+| `PropertySheet`, `Frame`, `ScrollableEditablePanel` and others without a factory                                                                            | A `.res` file can't create them.                                                                                                                                                                                                                                                                                                                                                                                               |
 
 ## Rename game text
 
