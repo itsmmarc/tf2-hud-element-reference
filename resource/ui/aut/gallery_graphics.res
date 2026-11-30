@@ -62,11 +62,82 @@
 					}
 				}
 
+				"C_AnimVMT"
+				{
+					"ControlName"					"EditablePanel"
+					"fieldName"						"C_AnimVMT"
+					"xpos"							"203"
+					"ypos"							"0"
+					"zpos"							"1"
+					"wide"							"194"
+					"tall"							"56"
+					"visible"						"1"
+					"enabled"						"1"
+					"proportionaltoparent"			"1"
+					"PaintBackgroundType"			"2"
+					"bgcolor_override"				"TransparentBlack"
+
+					"Title"
+					{
+						"ControlName"					"CExLabel"
+						"fieldName"						"Title"
+						"xpos"							"6"
+						"ypos"							"3"
+						"zpos"							"2"
+						"wide"							"182"
+						"tall"							"14"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"font"							"HudFontSmallestBold"
+						"labelText"						"ImagePanel (animated VMT)"
+						"textAlignment"					"west"
+						"fgcolor"						"TanLight"
+						"mouseinputenabled"				"0"
+					}
+
+					"Demo"
+					{
+						"ControlName"					"ImagePanel"
+						"fieldName"						"Demo"
+						"xpos"							"8"
+						"ypos"							"18"
+						"zpos"							"2"
+						"wide"							"34"
+						"tall"							"34"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"image"							"animated/tf2_logo_hourglass"
+						"scaleImage"					"1"
+						"mouseinputenabled"				"0"
+					}
+
+					"Use"
+					{
+						"ControlName"					"CExLabel"
+						"fieldName"						"Use"
+						"xpos"							"50"
+						"ypos"							"26"
+						"zpos"							"2"
+						"wide"							"138"
+						"tall"							"14"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"font"							"HudFontSmallest"
+						"labelText"						"The VMT animates itself"
+						"textAlignment"					"west"
+						"fgcolor"						"HudOffWhite"
+						"mouseinputenabled"				"0"
+					}
+				}
+
 				"C_TFImage"
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_TFImage"
-					"xpos"							"203"
+					"xpos"							"406"
 					"ypos"							"0"
 					"zpos"							"1"
 					"wide"							"194"
@@ -142,8 +213,8 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Scalable"
-					"xpos"							"406"
-					"ypos"							"0"
+					"xpos"							"0"
+					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
 					"tall"							"56"
@@ -196,7 +267,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Icon"
-					"xpos"							"0"
+					"xpos"							"203"
 					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
@@ -263,133 +334,12 @@
 					}
 				}
 
-				"C_Bitmap"
-				{
-					"ControlName"					"EditablePanel"
-					"fieldName"						"C_Bitmap"
-					"xpos"							"203"
-					"ypos"							"62"
-					"zpos"							"1"
-					"wide"							"194"
-					"tall"							"56"
-					"visible"						"1"
-					"enabled"						"1"
-					"proportionaltoparent"			"1"
-					"PaintBackgroundType"			"2"
-					"bgcolor_override"				"TransparentBlack"
-
-					"Title"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Title"
-						"xpos"							"6"
-						"ypos"							"3"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallestBold"
-						"labelText"						"BitmapImagePanel"
-						"textAlignment"					"west"
-						"fgcolor"						"TanLight"
-						"mouseinputenabled"				"0"
-					}
-
-					"Demo"
-					{
-						"ControlName"					"BitmapImagePanel"
-						"fieldName"						"Demo"
-						"xpos"							"8"
-						"ypos"							"18"
-						"zpos"							"2"
-						"wide"							"34"
-						"tall"							"34"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"image"							"glyph_achievements"
-					}
-				}
-
-				"C_Anim"
-				{
-					"ControlName"					"EditablePanel"
-					"fieldName"						"C_Anim"
-					"xpos"							"406"
-					"ypos"							"62"
-					"zpos"							"1"
-					"wide"							"194"
-					"tall"							"56"
-					"visible"						"1"
-					"enabled"						"1"
-					"proportionaltoparent"			"1"
-					"PaintBackgroundType"			"2"
-					"bgcolor_override"				"TransparentBlack"
-
-					"Title"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Title"
-						"xpos"							"6"
-						"ypos"							"3"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallestBold"
-						"labelText"						"AnimatingImagePanel"
-						"textAlignment"					"west"
-						"fgcolor"						"TanLight"
-						"mouseinputenabled"				"0"
-					}
-
-					"Demo"
-					{
-						"ControlName"					"AnimatingImagePanel"
-						"fieldName"						"Demo"
-						"xpos"							"8"
-						"ypos"							"18"
-						"zpos"							"2"
-						"wide"							"32"
-						"tall"							"32"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"image"							"ico_waiting"
-						"frames"						"4"
-						"scaleImage"					"1"
-					}
-
-					"Use"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Use"
-						"xpos"							"48"
-						"ypos"							"26"
-						"zpos"							"2"
-						"wide"							"140"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallest"
-						"labelText"						"Only code can start it"
-						"textAlignment"					"west"
-						"fgcolor"						"HudOffWhite"
-						"mouseinputenabled"				"0"
-					}
-				}
-
 				"C_Logo"
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Logo"
-					"xpos"							"0"
-					"ypos"							"124"
+					"xpos"							"406"
+					"ypos"							"62"
 					"zpos"							"1"
 					"wide"							"194"
 					"tall"							"56"
@@ -440,7 +390,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Particle"
-					"xpos"							"203"
+					"xpos"							"0"
 					"ypos"							"124"
 					"zpos"							"1"
 					"wide"							"194"
@@ -491,7 +441,7 @@
 								"particleName"					"mvm_item_godrays_glow"
 								"particle_xpos"					"c0"
 								"particle_ypos"					"20"
-								"particle_scale"				"2"
+								"particle_scale"				"10"
 								"loop"							"1"
 								"start_activated"				"1"
 							}
@@ -503,7 +453,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Model"
-					"xpos"							"406"
+					"xpos"							"203"
 					"ypos"							"124"
 					"zpos"							"1"
 					"wide"							"194"
@@ -584,8 +534,8 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_CBar"
-					"xpos"							"0"
-					"ypos"							"186"
+					"xpos"							"406"
+					"ypos"							"124"
 					"zpos"							"1"
 					"wide"							"194"
 					"tall"							"56"
@@ -636,7 +586,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_PBar"
-					"xpos"							"203"
+					"xpos"							"0"
 					"ypos"							"186"
 					"zpos"							"1"
 					"wide"							"194"
@@ -688,7 +638,7 @@
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Circle"
-					"xpos"							"406"
+					"xpos"							"203"
 					"ypos"							"186"
 					"zpos"							"1"
 					"wide"							"194"
@@ -736,116 +686,12 @@
 					}
 				}
 
-				"C_Analog"
-				{
-					"ControlName"					"EditablePanel"
-					"fieldName"						"C_Analog"
-					"xpos"							"0"
-					"ypos"							"248"
-					"zpos"							"1"
-					"wide"							"194"
-					"tall"							"56"
-					"visible"						"1"
-					"enabled"						"1"
-					"proportionaltoparent"			"1"
-					"PaintBackgroundType"			"2"
-					"bgcolor_override"				"TransparentBlack"
-
-					"Title"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Title"
-						"xpos"							"6"
-						"ypos"							"3"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallestBold"
-						"labelText"						"AnalogBar"
-						"textAlignment"					"west"
-						"fgcolor"						"TanLight"
-						"mouseinputenabled"				"0"
-					}
-
-					"Demo"
-					{
-						"ControlName"					"AnalogBar"
-						"fieldName"						"Demo"
-						"xpos"							"6"
-						"ypos"							"26"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"12"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"fgcolor_override"				"TFOrange"
-						"bgcolor_override"				"TanDark"
-						"analogValue"					"0.65"
-					}
-				}
-
-				"C_CAnalog"
-				{
-					"ControlName"					"EditablePanel"
-					"fieldName"						"C_CAnalog"
-					"xpos"							"203"
-					"ypos"							"248"
-					"zpos"							"1"
-					"wide"							"194"
-					"tall"							"56"
-					"visible"						"1"
-					"enabled"						"1"
-					"proportionaltoparent"			"1"
-					"PaintBackgroundType"			"2"
-					"bgcolor_override"				"TransparentBlack"
-
-					"Title"
-					{
-						"ControlName"					"CExLabel"
-						"fieldName"						"Title"
-						"xpos"							"6"
-						"ypos"							"3"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"14"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"font"							"HudFontSmallestBold"
-						"labelText"						"ContinuousAnalogBar"
-						"textAlignment"					"west"
-						"fgcolor"						"TanLight"
-						"mouseinputenabled"				"0"
-					}
-
-					"Demo"
-					{
-						"ControlName"					"ContinuousAnalogBar"
-						"fieldName"						"Demo"
-						"xpos"							"6"
-						"ypos"							"26"
-						"zpos"							"2"
-						"wide"							"182"
-						"tall"							"12"
-						"visible"						"1"
-						"enabled"						"1"
-						"proportionaltoparent"			"1"
-						"fgcolor_override"				"TFOrange"
-						"bgcolor_override"				"TanDark"
-						"analogValue"					"0.65"
-					}
-				}
-
 				"C_Rotate"
 				{
 					"ControlName"					"EditablePanel"
 					"fieldName"						"C_Rotate"
 					"xpos"							"406"
-					"ypos"							"248"
+					"ypos"							"186"
 					"zpos"							"1"
 					"wide"							"194"
 					"tall"							"56"
@@ -874,7 +720,7 @@
 						"mouseinputenabled"				"0"
 					}
 
-					// rotating_* are real pixels, so this does not scale with resolution
+					// Turns from start_degrees to progress x end_degrees at approach_speed. 1000 turns lasts over an hour. rotating_* are real pixels.
 					"Demo"
 					{
 						"ControlName"					"RotatingProgressBar"
@@ -887,17 +733,36 @@
 						"visible"						"1"
 						"enabled"						"1"
 						"proportionaltoparent"			"1"
-						"image"							"glyph_options"
-						"progress"						"0.5"
+						"image"							"blog_forward"
+						"progress"						"1"
 						"start_degrees"					"0"
-						"end_degrees"					"90"
+						"end_degrees"					"360000"
 						"approach_speed"				"90"
 						"rot_origin_x_percent"			"0.5"
 						"rot_origin_y_percent"			"0.5"
-						"rotating_x"					"10"
-						"rotating_y"					"10"
-						"rotating_wide"					"48"
-						"rotating_tall"					"48"
+						"rotating_x"					"8"
+						"rotating_y"					"8"
+						"rotating_wide"					"64"
+						"rotating_tall"					"64"
+					}
+
+					"Use"
+					{
+						"ControlName"					"CExLabel"
+						"fieldName"						"Use"
+						"xpos"							"54"
+						"ypos"							"26"
+						"zpos"							"2"
+						"wide"							"136"
+						"tall"							"14"
+						"visible"						"1"
+						"enabled"						"1"
+						"proportionaltoparent"			"1"
+						"font"							"HudFontSmallest"
+						"labelText"						"Spins after loading"
+						"textAlignment"					"west"
+						"fgcolor"						"HudOffWhite"
+						"mouseinputenabled"				"0"
 					}
 				}
 			}
