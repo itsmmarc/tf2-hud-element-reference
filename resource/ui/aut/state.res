@@ -5,3 +5,6 @@
 #base "../../../../../cfg/aut/aut_check.txt"
 #base "../../../../../cfg/aut/aut_size.txt"
 #base "../../../../../cfg/aut/aut_color.txt"
+#base "../../../../../cfg/aut/aut_ncheck.txt"
+#base "../../../../../cfg/aut/aut_ntoggle.txt"
+#base "../../../../../cfg/aut/aut_nradio.txt"

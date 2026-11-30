@@ -1,6 +1,6 @@
 # advanced-ui-tech
 
-TF2's default HUD, with the main menu replaced by examples of VGUI controls. The Custom page adds a checkbox, radio group, dropdown, info popover and confirm dialog that save their state using `#base` and `con_logfile`.
+TF2's default HUD, with the main menu replaced by examples of VGUI controls. The Custom page adds a checkbox, radio group, dropdown, info popover and confirm dialog built with `#base` and `con_logfile`. It also has native `CExCheckButton`, `ToggleButton` and `RadioButton` controls that show saved settings. All the settings on the page are saved.
 
 ## Install
 

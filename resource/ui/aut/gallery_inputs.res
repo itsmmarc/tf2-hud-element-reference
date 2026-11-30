@@ -381,7 +381,7 @@
 						"font"							"HudFontSmallest"
 						"labelText"						"Not saved"
 						"smallcheckimage"				"1"
-						"fgcolor"						"TanLight"
+						"defaultFgColor_override"		"TanLight"
 					}
 				}
 
