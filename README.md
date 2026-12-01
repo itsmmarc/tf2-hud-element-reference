@@ -8,6 +8,20 @@ Put this folder in `tf/custom/`, remove any other HUD, and restart the game. The
 
 If the tabs or Custom page don't respond, another mod's `valve.rc` is probably being used instead. Add `exec aut_setup` to your `autoexec.cfg`.
 
+## Screenshots
+
+![alt text](screenshots/text.jpg)
+
+![alt text](screenshots/inputs.jpg)
+
+![alt text](screenshots/graphics.jpg)
+
+![alt text](screenshots/containers.jpg)
+
+![alt text](screenshots/custom.jpg)
+
+![alt text](screenshots/options.jpg)
+
 ## Files
 
 | File                                    | Purpose                                                                                     |
